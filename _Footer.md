@@ -1,1 +1,1 @@
-[Václav Pisinger](https://vaclavpi.github.io/)
+[© Václav Pisinger](https://vaclavpi.github.io/)
